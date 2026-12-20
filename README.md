@@ -64,6 +64,8 @@ Download the trained ResNet50 model:
 
 [Download resnet50_best_newsplit.keras](https://drive.google.com/file/d/14wKaTtqXch0_0CMf6XkuCFJN09yLBQDM/view?usp=sharing)
 
+**Download Label Encoder:** [label_encoder.pkl](https://drive.google.com/file/d/1dQbYGjDrpLFnCihMUChuDVI3GBh4dyyZ/view?usp=drive_link)
+
 The Google Drive file must be accessible to reviewers.
 
 ## Installation
