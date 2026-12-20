@@ -1,0 +1,9 @@
+tensorflow
+flask
+numpy
+opencv-python
+Pillow
+pandas
+scikit-learn
+matplotlib
+pyngrok
